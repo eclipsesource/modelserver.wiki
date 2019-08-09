@@ -10,7 +10,7 @@ Set as Default > Apply and Close
 
 _Activate checkstyle for new projects:_
 
-Project > Right click > Preferences > Checkstyle > Checkstyle active for this project > Choose modelserver-checkstyle
+Project > Right click > Properties > Checkstyle > Checkstyle active for this project > Choose modelserver-checkstyle
 
 ### Formatter configurations
 
