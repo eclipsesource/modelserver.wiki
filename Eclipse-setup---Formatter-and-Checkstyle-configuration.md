@@ -8,6 +8,10 @@ Window > Preferences > Checkstyle > Global Check Configurations > New
 
 Set as Default > Apply and Close
 
+_Activate checkstyle for new projects:_
+
+Project > Right click > Preferences > Checkstyle > Checkstyle active for this project > Choose modelserver-checkstyle
+
 ### Formatter configurations
 
 Window > Preferences > Java > Code Style >
@@ -15,7 +19,7 @@ Window > Preferences > Java > Code Style >
 * Formatter > Import .checkstyle/checkstyle-formatter.xml > Apply and Close
 * Organize Imports > Import .checkstyle/codestyle.importorder > Apply and Close
 
-### Autoformatting [Optional]
+### Autoformatting
 
 Window > Preferences > Java > Editor > Save Actions:
 * [x] Perform selected actions on save
